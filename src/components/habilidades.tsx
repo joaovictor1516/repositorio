@@ -1,3 +1,5 @@
+import "./habilidades.css";
+
 interface HabilidadesInterface {
     nome: undefined | string;
     imagem: undefined | string;
@@ -6,16 +8,16 @@ interface HabilidadesInterface {
 
 export function Habilidades(props: HabilidadesInterface){
     return(
-        <>
-            <span id="nome">
+        <div>
+            <h3 id="nome">
                 {props.nome}
-            </span>
+            </h3>
  
            <img src={props.imagem} alt={`Logo da linguagem ${props.nivel}`} id="imagem"/>
 
            <p id="nivel">
                 {props.nivel}
            </p>
-        </>
+        </div>
     )    
 }
