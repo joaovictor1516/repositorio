@@ -1,29 +1,37 @@
+import "./projetos.css";
+
 interface ProjetosInterface {
-    habilidades: string[];
-    descricao: string;
-    titulo: string;
-    imagem_link: string;
-    link: string;
+    habilidades: undefined | string[];
+    descricao: undefined | string;
+    titulo: undefined | string;
+    imagem: undefined | string;
+    link: undefined | string;
 }
 
 export function Projetos(props: ProjetosInterface){
-    <>
-        <h3 id="">
-            {props.titulo}
-        </h3>
+    return (
+        <div>
+            <h3 id="titulo">
+                {props.titulo}
+            </h3>
 
-        <img src={props.imagem_link} alt={props.titulo} id=""/>
+            <img src={props.imagem} alt={props.titulo} id="imagem"/>
 
-        <p id="">
-            {props.descricao}
-        </p>
+            <p id="descricao">
+                {props.descricao}
+            </p>
 
-        {props.habilidades.map((habilidade) => {
-            return(
-                <div className="">
-                    {habilidade}
-                </div>
-            )
-        })}
-    </>
+            <a href={props.link} id="link">
+                Link para acessar o projeto
+            </a>
+
+            {props.habilidades?.map((habilidade) => {
+                return(
+                    <span id="habilidades">
+                        {habilidade}
+                    </span>
+                )
+            })}
+        </div>
+    )
 }
