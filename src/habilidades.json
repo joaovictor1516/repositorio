@@ -1,0 +1,39 @@
+{
+    "habilidades": [
+        {
+            "nome": "TypeScript",
+            "imagem": "",
+            "nivel": "intermediario"
+        },
+        {
+            "nome": "React.JS",
+            "imagem": "",
+            "nivel": "intermediario"
+        },
+        {
+            "nome": "Node.JS",
+            "imagem": "",
+            "nivel": "intermediario"
+        },
+        {
+            "nome": "SQL",
+            "imagem": "",
+            "nivel": "iniciante"
+        },
+        {
+            "nome": "Python",
+            "imagem": "",
+            "nivel": "intermediario"
+        },
+        {
+            "nome": "Git",
+            "imagem": "",
+            "nivel": "intermediario"
+        },
+        {
+            "nome": "Linux",
+            "imagem": "",
+            "nivel": "basico"
+        }
+    ]
+}
